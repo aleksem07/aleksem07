@@ -29,7 +29,7 @@
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=aleksem07&label=Profile%20Views&color=12&icon=5&pretty=true)](https://visitcount.itsvg.in)
+![Profile Views](https://komarev.com/ghpvc/?username=aleksem07&label=Profile+Views&style=flat-square)
 
 <!--
 **aleksem07/aleksem07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
