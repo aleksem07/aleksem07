@@ -27,8 +27,8 @@
 ---
 
 <p>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aleksem07&amp;layout=compact&amp;langs_count=10&amp;theme=github_dark" alt="Top Langs" width="270" align="top">
-  <img src="https://github-stats-extended.vercel.app/api?username=aleksem07&amp;theme=github_dark&amp;show_icons=true&amp;card_width=300&amp;hide_rank=true" alt="GitHub Stats" width="270" align="top">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aleksem07&amp;layout=compact&amp;langs_count=10&amp;theme=github_dark" alt="Top Langs" width="270" height="194" align="top">
+  <img src="https://github-stats-extended.vercel.app/api?username=aleksem07&amp;theme=github_dark&amp;show_icons=true&amp;card_width=297&amp;hide_rank=true&amp;line_height=28" alt="GitHub Stats" width="270" height="194" align="top">
 </p>
 
 ---
