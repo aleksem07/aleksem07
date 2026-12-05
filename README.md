@@ -6,7 +6,27 @@
 
 ---
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aleksem07&layout=compact&langs_count=10&theme=github_dark)
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/aleksem07/jira-routing-agent">jira-routing-agent</a></strong>
+      <p>LLM-assisted issue assignment for Jira Data Center.</p>
+      <a href="https://github.com/aleksem07/jira-routing-agent/actions/workflows/version.yml"><img src="https://github.com/aleksem07/jira-routing-agent/actions/workflows/version.yml/badge.svg?branch=main" alt="Jira Routing Agent CI"></a>
+      <br><a href="https://github.com/aleksem07/jira-routing-agent#запуск">Local demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/aleksem07/eCommerce-App">eCommerce-App</a></strong>
+      <p>A team-built TypeScript storefront powered by commercetools.</p>
+      <a href="https://github.com/aleksem07/eCommerce-App#install">Run locally</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aleksem07&layout=compact&langs_count=10&theme=github_dark) ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=aleksem07&theme=github_dark&show_icons=true&card_width=300&hide_rank=true)
 
 ---
 
