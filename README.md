@@ -26,7 +26,10 @@
 
 ---
 
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=aleksem07&layout=compact&langs_count=10&theme=github_dark) ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=aleksem07&theme=github_dark&show_icons=true&card_width=300&hide_rank=true)
+<p>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aleksem07&amp;layout=compact&amp;langs_count=10&amp;theme=github_dark" alt="Top Langs" width="270" align="top">
+  <img src="https://github-stats-extended.vercel.app/api?username=aleksem07&amp;theme=github_dark&amp;show_icons=true&amp;card_width=300&amp;hide_rank=true" alt="GitHub Stats" width="270" align="top">
+</p>
 
 ---
 
@@ -45,23 +48,3 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original-wordmark.svg" title="Git"  alt="Git" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/raw/master/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="40" height="40">&nbsp;
   <img src="https://github.com/devicons/devicon/raw/master/icons/graphql/graphql-plain-wordmark.svg" title="Graphql" alt="Graphql" width="40" height="40">&nbsp;
-</div>
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=aleksem07&label=Profile+Views&style=flat-square&base=197)
-
-<!--
-**aleksem07/aleksem07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
